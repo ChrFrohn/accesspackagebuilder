@@ -60,6 +60,7 @@ Add the following to a `.env` file:
 AZURE_CLIENT_ID=<your-client-id>
 AZURE_CLIENT_SECRET=<your-client-secret>
 NODE_ENV=development
+AZURE_TENANT_ID=<your-tenant-id>  # Optional: forces login to a specific tenant (e.g. for guest account access). Defaults to "common" (multi-tenant) if not set.
 ```
 
 ### Running the Project  

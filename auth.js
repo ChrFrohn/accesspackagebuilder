@@ -7,7 +7,7 @@ const hljs = require("highlight.js");
 const msalConfig = {
   auth: {
     clientId: process.env.AZURE_CLIENT_ID,
-    authority: "https://login.microsoftonline.com/common",
+    authority: `https://login.microsoftonline.com/${process.env.AZURE_TENANT_ID || "common"}`,
     clientSecret: process.env.AZURE_CLIENT_SECRET,
   },
 };
